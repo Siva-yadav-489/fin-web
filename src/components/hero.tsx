@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ActionButton from "./actionButton";
+import Globe from "./globe";
 
 export default function Hero() {
   const partners = [
@@ -45,16 +46,9 @@ export default function Hero() {
 
   return (
     <section className="relative min-h-screen flex flex-col items-center overflow-hidden">
-      {/* Background Image with Bottom Fade */}
-      <Image
-        src="/images/hero-bg-56586a.png"
-        alt="Hero Background"
-        width={600}
-        height={600}
-        priority
-        className="absolute left-1/2 -translate-x-1/2 bottom-33 w-[75%] object-contain"
-      />
-      <div className="absolute inset-x-0 bottom-33 h-[35vh] bg-linear-to-t from-dark-primary via-dark-primary/60 to-transparent z-1" />
+      <Globe />
+      <div className="absolute inset-0 z-1 bg-[radial-gradient(circle_at_center,transparent_35%,var(--dark-primary)_85%)]" />
+      <div className="absolute inset-x-0 bottom-0 h-[35vh] bg-linear-to-t from-dark-primary via-dark-primary/60 to-transparent z-1" />
 
       {/* Hero Content */}
       <div className="relative z-10 text-center pt-29 pb-73 px-8 flex flex-col items-center justify-start">
