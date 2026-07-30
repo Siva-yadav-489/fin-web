@@ -1,15 +1,29 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const fontCirkaBold = localFont({
+  src: "./fonts/PPCirka-Bold.woff2",
+  display: "swap",
+  variable: "--font-cirka-bold",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const fontCirkaMedium = localFont({
+  src: "./fonts/PPCirka-Medium.woff2",
+  display: "swap",
+  variable: "--font-cirka-medium",
+});
+
+const fontHaas = localFont({
+  src: "./fonts/NeueHaasGroteskText-55Roman.woff2",
+  display: "swap",
+  variable: "--font-haas",
+});
+
+const fontHaasMedium = localFont({
+  src: "./fonts/NeueHaasGroteskText-65Medium.woff2",
+  display: "swap",
+  variable: "--font-haas-medium",
 });
 
 export const metadata: Metadata = {
@@ -25,7 +39,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${fontCirkaBold.variable} ${fontCirkaMedium.variable} ${fontHaas.variable} ${fontHaasMedium.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
