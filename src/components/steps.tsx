@@ -4,6 +4,7 @@ import React, { useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "motion/react";
 import DottedBorder from "./dottedBorder";
+import RevealText from "./revealText";
 
 export default function Steps() {
   const [activeTab, setActiveTab] = useState(0);
@@ -69,10 +70,10 @@ export default function Steps() {
       {/* Section Header */}
       <div className="max-w-179.5 mx-auto text-center">
         <p className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-secondary">
-        Enterprise simulation, from data to decisions.
+          <RevealText text="Enterprise simulation, from data to decisions." />
         </p>
         <h2 className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-primary mt-2">
-        One platform. Governed data. Measured outcomes.
+          <RevealText text="One platform. Governed data. Measured outcomes." />
         </h2>
       </div>
 

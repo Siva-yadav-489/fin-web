@@ -1,45 +1,59 @@
 import Image from "next/image";
 import ActionButton from "./actionButton";
 import Globe from "./globe";
+import RevealText from "./revealText";
+import FadeUp from "./fadeUp";
 import DottedBorder from "./dottedBorder";
 
 export default function Hero() {
   const partners = [
-    { src: "/images/mesh-logo.svg", alt: "Mesh", width: 100, height: 36 },
+    { src: "/brands/sapiens.svg", alt: "Sapiens", width: 100, height: 36 },
     {
-      src: "/images/nsave-testimonial.svg",
-      alt: "Nsave",
+      src: "/brands/nyc.svg",
+      alt: "NYC",
       width: 100,
       height: 36,
     },
     {
-      src: "/images/infinite-logo.svg",
-      alt: "Infinite",
+      src: "/brands/publicis-sapient.svg",
+      alt: "Publicis Sapient",
       width: 100,
       height: 36,
     },
     {
-      src: "/images/cadana-testimonial.svg",
-      alt: "Cadana Pay",
+      src: "/brands/amazon.svg",
+      alt: "Amazon",
       width: 120,
       height: 36,
     },
-    { src: "/images/mesh-logo.svg", alt: "Mesh", width: 100, height: 36 },
     {
-      src: "/images/nsave-testimonial.svg",
-      alt: "Nsave",
+      src: "/brands/microsoft.svg",
+      alt: "Microsoft",
+      width: 120,
+      height: 36,
+    },
+    { src: "/brands/sapiens.svg", alt: "Sapiens", width: 100, height: 36 },
+    {
+      src: "/brands/nyc.svg",
+      alt: "NYC",
       width: 100,
       height: 36,
     },
     {
-      src: "/images/infinite-logo.svg",
-      alt: "Infinite",
+      src: "/brands/publicis-sapient.svg",
+      alt: "Publicis Sapient",
       width: 100,
       height: 36,
     },
     {
-      src: "/images/cadana-testimonial.svg",
-      alt: "Cadana Pay",
+      src: "/brands/amazon.svg",
+      alt: "Amazon",
+      width: 120,
+      height: 36,
+    },
+    {
+      src: "/brands/microsoft.svg",
+      alt: "Microsoft",
       width: 120,
       height: 36,
     },
@@ -54,14 +68,19 @@ export default function Hero() {
       {/* Hero Content */}
       <div className="relative z-10 text-center pt-29 pb-73 px-8 flex flex-col items-center justify-start">
         <h1 className="font-cirka-medium text-[48px] md:text-[5.5vw] lg:text-[73px] leading-[0.9] tracking-[-0.02em] text-light-primary max-w-225 mb-8 text-center">
-        Rehearse Reality
-          <br />
-          Before You Commit
+          <RevealText text={"Rehearse Reality\nBefore You Commit"} />
         </h1>
-        <p className="mb-10 text-sm tracking-tighter text-light-secondary max-w-[600px] font-haas text-center">
-        Turn enterprise data into governed behavioral simulations, so your team can test customer, market, and operational decisions before they happen in the real world.
-        </p>
-        <div className="flex gap-2 flex-wrap justify-center font-cirka">
+        <FadeUp delay={0.3}>
+          <p className="mb-10 text-sm tracking-tighter text-light-secondary max-w-[600px] font-haas text-center">
+            Turn enterprise data into governed behavioral simulations, so your
+            team can test customer, market, and operational decisions before
+            they happen in the real world.
+          </p>
+        </FadeUp>
+        <FadeUp
+          delay={0.6}
+          className="flex gap-2 flex-wrap justify-center font-cirka"
+        >
           <ActionButton href="#" type="solid" className="pt-2 pb-1.25 px-10">
             <span>Book a demo</span>
           </ActionButton>
@@ -70,7 +89,7 @@ export default function Hero() {
               <span>Read the Research</span>
             </ActionButton>
           </DottedBorder>
-        </div>
+        </FadeUp>
       </div>
 
       {/* Logo Marquee Section */}
@@ -83,10 +102,9 @@ export default function Hero() {
                 key={`p1-${index}`}
                 src={partner.src}
                 alt={partner.alt}
-                width={partner.width}
-                height={partner.height}
-                className="h-9 w-auto opacity-60 brightness-0 invert-[0.85] object-contain shrink-0"
-                style={{ width: "auto", height: "auto" }}
+                width={50}
+                height={36}
+                className="w-[96px] h-[32px] object-contain shrink-0"
               />
             ))}
           </div>
@@ -100,10 +118,9 @@ export default function Hero() {
                 key={`p2-${index}`}
                 src={partner.src}
                 alt={partner.alt}
-                width={partner.width}
-                height={partner.height}
-                className="h-9 w-auto opacity-60 brightness-0 invert-[0.85] object-contain shrink-0"
-                style={{ width: "auto", height: "auto" }}
+                width={50}
+                height={36}
+                className="w-[96px] h-[32px] object-contain shrink-0"
               />
             ))}
           </div>

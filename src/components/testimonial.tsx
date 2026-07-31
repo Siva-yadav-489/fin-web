@@ -12,8 +12,8 @@ export default function Testimonial() {
       quote:
         "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
       author: "Bam Azizi, CEO",
-      logo: "/images/mesh-logo.svg",
-      name: "Mesh",
+      logo: "/clients/sapiens.svg",
+      name: "Sapiens",
       photo: "/testimonial.webp",
       logoWidth: 100,
     },
@@ -21,8 +21,8 @@ export default function Testimonial() {
       quote:
       "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
     author: "Bam Azizi, CEO",
-      logo: "/images/nsave-testimonial.svg",
-      name: "Nsave",
+    logo: "/clients/publicis-sapient.svg",
+      name: "Publicis Sapient",
       photo: "/testimonial.webp", 
       logoWidth: 100,
     },
@@ -30,8 +30,8 @@ export default function Testimonial() {
       quote:
         "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
       author: "Bam Azizi, CEO",
-      logo: "/images/infinite-logo.svg",
-      name: "Infinite",
+      logo: "/clients/amazon.svg",
+      name: "Amazon",
       photo: "/testimonial.webp",
       logoWidth: 110,
     },
@@ -39,8 +39,8 @@ export default function Testimonial() {
       quote:
         "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
       author: "Bam Azizi, CEO",
-      logo: "/images/cadana-testimonial.svg",
-      name: "Cadana Pay",
+      logo: "/clients/microsoft.svg",
+      name: "Microsoft",
       photo: "/testimonial.webp",
       logoWidth: 120,
     },
@@ -87,7 +87,7 @@ export default function Testimonial() {
             <button
               type="button"
               onClick={() => setActiveIndex(idx)}
-              className={`py-7 flex items-center justify-center cursor-pointer transition-all duration-300 bg-transparent ${
+              className={`py-7 w-full flex items-center justify-center cursor-pointer transition-all duration-300 bg-transparent ${
                 activeIndex === idx
                   ? "opacity-100"
                   : "opacity-40 group-hover:opacity-70"

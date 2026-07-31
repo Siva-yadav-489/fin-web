@@ -1,5 +1,7 @@
 import React from "react";
 import Image from "next/image";
+import RevealText from "./revealText";
+import RevealItem from "./revealItem";
 
 export default function Regulated() {
   const countries = [
@@ -25,11 +27,7 @@ export default function Regulated() {
       {/* Regulated Info */}
       <div className="xl:col-span-1 py-12 pr-0 xl:pr-24">
         <h2 className="font-cirka-medium text-[64px] leading-[0.93] tracking-tight text-dark-primary mb-3.75">
-          Governed.
-          <br />
-          Measurable.
-          <br />
-          Enterprise-ready.
+          <RevealText text={"Governed.\nMeasurable.\nEnterprise-ready."} />
         </h2>
         <p className="text-[13.6px] leading-4.75 text-dark-secondary font-haas">
         From customer-cloud deployment and governed enterprise data to auditability and measurable simulations, every layer is designed for enterprise confidence.
@@ -39,8 +37,9 @@ export default function Regulated() {
       {/* Regulated Cards Grid */}
       <div className="xl:col-span-3 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
         {countries.map((country, idx) => (
-          <article
+          <RevealItem
             key={idx}
+            index={idx}
             className="relative h-132.5 overflow-hidden flex flex-col justify-end p-8 group cursor-pointer"
           >
             {/* Background Image */}
@@ -75,7 +74,7 @@ export default function Regulated() {
                 {country.status}
               </p>
             </div>
-          </article>
+          </RevealItem>
         ))}
       </div>
     </section>
