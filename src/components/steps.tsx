@@ -67,7 +67,7 @@ export default function Steps() {
   return (
     <section ref={sectionRef} className="relative px-8 pt-100 w-full">
       {/* Section Header */}
-      <div className="max-w-179.5 mx-auto mb-70 text-center">
+      <div className="max-w-179.5 mx-auto text-center">
         <p className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-secondary">
         Enterprise simulation, from data to decisions.
         </p>
@@ -77,9 +77,9 @@ export default function Steps() {
       </div>
 
       {/* Code Visualizer Grid / Layout */}
-      <div className="max-w-7xl w-full mx-auto grid grid-rows-2 ">
+      <div className="max-w-5xl w-full mx-auto py-20">
         {/* Code Block 1 */}
-        <div className={`w-[50%] justify-self-start`}>
+        {/* <div className={`w-[50%] justify-self-start`}>
           <motion.div
             style={{
               x: leftX,
@@ -96,7 +96,6 @@ export default function Steps() {
               sizes="480px"
               className="object-contain"
             />
-            {/* Connector Top F Shape */}
             <motion.div
               style={{ opacity: leftConnectorOpacity }}
               className="absolute right-0 bottom-0 w-[15%] h-9 hidden xl:block"
@@ -110,10 +109,14 @@ export default function Steps() {
               />
             </motion.div>
           </motion.div>
+        </div> */}
+
+        <div className="relative w-full h-full aspect-video">
+            <Image src="/platform.webp" alt="Steps Background" fill className="object-cover" />
         </div>
 
         {/* Code Block 2 */}
-        <div className={`w-[50%] justify-self-end`}>
+        {/* <div className={`w-[50%] justify-self-end`}>
           <motion.div
             style={{
               x: rightX,
@@ -130,7 +133,7 @@ export default function Steps() {
               sizes="480px"
               className="object-contain"
             />
-            {/* Connector Bottom F Shape */}
+            Connector Bottom F Shape
             <motion.div
               style={{ opacity: rightConnectorOpacity }}
               className="absolute left0 top-0 w-[15%] h-12 hidden xl:block"
@@ -144,11 +147,11 @@ export default function Steps() {
               />
             </motion.div>
           </motion.div>
-        </div>
+        </div> */}
       </div>
 
       {/* Tabs list */}
-      <div className="grid grid-cols-4 gap-8 mt-35">
+      <div className="grid grid-cols-4 gap-8">
         {tabs.map((tab, idx) => (
           <DottedBorder
             key={idx}

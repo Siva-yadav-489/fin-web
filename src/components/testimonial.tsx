@@ -14,7 +14,7 @@ export default function Testimonial() {
       author: "Bam Azizi, CEO",
       logo: "/images/mesh-logo.svg",
       name: "Mesh",
-      photo: "/images/bam-azizi-56586a.png",
+      photo: "/testimonial.webp",
       logoWidth: 100,
     },
     {
@@ -23,7 +23,7 @@ export default function Testimonial() {
     author: "Bam Azizi, CEO",
       logo: "/images/nsave-testimonial.svg",
       name: "Nsave",
-      photo: "/images/bam-azizi-56586a.png", // Reusing standard portrait
+      photo: "/testimonial.webp", 
       logoWidth: 100,
     },
     {
@@ -32,7 +32,7 @@ export default function Testimonial() {
       author: "Bam Azizi, CEO",
       logo: "/images/infinite-logo.svg",
       name: "Infinite",
-      photo: "/images/bam-azizi-56586a.png", // Reusing standard portrait
+      photo: "/testimonial.webp",
       logoWidth: 110,
     },
     {
@@ -41,7 +41,7 @@ export default function Testimonial() {
       author: "Bam Azizi, CEO",
       logo: "/images/cadana-testimonial.svg",
       name: "Cadana Pay",
-      photo: "/images/bam-azizi-56586a.png", // Reusing standard portrait
+      photo: "/testimonial.webp",
       logoWidth: 120,
     },
   ];
@@ -63,8 +63,8 @@ export default function Testimonial() {
         </div>
 
         {/* Right Side: Photo */}
-        <div className="flex justify-center items-center">
-          <div className="relative w-75 h-75  overflow-hidden">
+        <div className="flex-1 flex justify-center items-center">
+          <div className="relative w-full aspect-square overflow-hidden">
             <Image
               src={current.photo}
               alt={current.author}
@@ -77,7 +77,7 @@ export default function Testimonial() {
       </div>
 
       {/* Selectors / Logos Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-50 ">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-30">
         {testimonials.map((t, idx) => (
           <DottedBorder
             key={idx}

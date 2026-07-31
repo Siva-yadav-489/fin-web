@@ -4,15 +4,15 @@ import Image from "next/image";
 export default function Regulated() {
   const countries = [
     {
-      name: "UAE",
-      status: "Payment Services Provider",
-      bgImage: "/images/uae-257874.png",
+      name: "Customer-Cloud Deployment",
+      status: "Your data stays within your cloud environment, giving teams full control over security, governance, and compliance.",
+      bgImage: "/enterprise/cloud-deployment.png",
       flagImage: "/images/uae-flag.svg",
     },
     {
-      name: "USA",
-      status: "Pending bank sponsorship",
-      bgImage: "/images/usa-257874.png",
+      name: "Enterprise Governance",
+      status: "Workspace isolation, RBAC, audit trails, and controlled simulation workflows built for enterprise operations.",
+      bgImage: "/enterprise/enterprise-governance.png",
       flagImage: "/images/usa-flag.svg",
     },
   ];
@@ -59,7 +59,7 @@ export default function Regulated() {
 
             {/* Content Details */}
             <div className="relative z-20 text-light-primary">
-              <div className="relative w-12 h-12 mb-5.75">
+              {/* <div className="relative w-12 h-12 mb-5.75">
                 <Image
                   src={country.flagImage}
                   alt={`${country.name} flag`}
@@ -67,8 +67,8 @@ export default function Regulated() {
                   sizes="48px"
                   className="object-contain"
                 />
-              </div>
-              <h3 className="font-cirka-medium text-[48px] leading-12 text-light-primary mb-2">
+              </div> */}
+              <h3 className="font-cirka-medium text-[38px] leading-10 text-light-primary mb-2">
                 {country.name}
               </h3>
               <p className="text-[13px] leading-4.75 text-light-primary font-haas">

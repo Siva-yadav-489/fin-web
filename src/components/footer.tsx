@@ -10,8 +10,9 @@ export default function Footer() {
       <div className="relative overflow-hidden min-h-168.25 flex items-center justify-center mt-24 mb-16">
         {/* Background Image & Overlay */}
         <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 bg-black/50 z-10" />
           <Image
-            src="/images/footer-bg-7348a0.png"
+            src="/join-us.webp"
             alt="Footer Background"
             fill
             sizes="100vw"
