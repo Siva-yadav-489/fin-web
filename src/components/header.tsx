@@ -78,12 +78,13 @@ export default function Header() {
           ))}
         </div>
         <ActionButton
-          buttonText="Book a demo"
           href="#"
-          className={`transition-colors duration-300 ${
+          className={`transition-colors duration-300 pt-2 pb-1.25 px-10 ${
             isLightSection ? "text-dark-primary" : "text-light-primary"
           }`}
-        />
+        >
+          <span>Book a demo</span>
+        </ActionButton>
       </nav>
     </header>
   );

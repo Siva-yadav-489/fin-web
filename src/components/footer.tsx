@@ -24,13 +24,25 @@ export default function Footer() {
             Let the money flow.
           </h2>
           <div className="flex gap-4 flex-wrap justify-center font-cirka-medium">
-            <ActionButton buttonText="Get in touch" href="#" type="solid" />
+            <ActionButton href="#" type="solid" className="pt-2 pb-1.25 px-10">
+              <div className="flex items-center gap-2">
+                <Image
+                  src={"/images/whatsapp.svg"}
+                  alt=""
+                  width={16}
+                  height={16}
+                  className="size-4 mb-1"
+                />
+                <span>Get in touch</span>
+              </div>
+            </ActionButton>
             <ActionButton
-              buttonText="Explore the docs"
               href="#"
-              className="text-gold-light"
+              className="text-gold-light pt-2 pb-1.25 px-10"
               hoverEnabled={false}
-            />
+            >
+              <span>Explore the docs</span>
+            </ActionButton>
           </div>
         </div>
       </div>
@@ -246,14 +258,65 @@ export default function Footer() {
         </nav>
 
         {/* Ask AI Widget */}
-        <div className="xl:col-start-2 xl:col-span-3 pt-12">
+        <div className="xl:col-start-2 xl:col-span-3 flex flex-col w-fit pt-12">
           <h4 className="font-haas text-sm text-light-primary mb-4">
             Ask AI about Fin.com
           </h4>
-          <div className="flex gap-4 flex-wrap">
-            <ActionButton buttonText=" ChatGPT ↗" href="#" />
-            <ActionButton buttonText=" Claude ↗" href="#" />
-            <ActionButton buttonText=" Perplexity ↗" href="#" />
+          <div className="flex gap-4 ">
+            <ActionButton href="#" className="p-3 h-full w-full">
+              <div className="flex items-center gap-2">
+                <Image
+                  src={"/images/chatgpt.svg"}
+                  alt=""
+                  width={16}
+                  height={16}
+                  className="size-4"
+                />
+                <span>ChatGPT </span>
+                <Image
+                  src={"images/top-right-arrow.svg"}
+                  alt=""
+                  width={16}
+                  height={16}
+                />
+              </div>
+            </ActionButton>
+            <ActionButton href="#" className="p-3 h-full w-full">
+              <div className="flex items-center gap-2">
+                <Image
+                  src={"/images/claude.svg"}
+                  alt=""
+                  width={16}
+                  height={16}
+                  className="size-4"
+                />
+                <span>Claude </span>
+                <Image
+                  src={"images/top-right-arrow.svg"}
+                  alt=""
+                  width={16}
+                  height={16}
+                />
+              </div>
+            </ActionButton>
+            <ActionButton href="#" className="p-3 h-full w-full">
+              <div className="flex items-center gap-2">
+                <Image
+                  src={"/images/perplexity.svg"}
+                  alt=""
+                  width={16}
+                  height={16}
+                  className="size-4"
+                />
+                <span>Perplexity </span>
+                <Image
+                  src={"images/top-right-arrow.svg"}
+                  alt=""
+                  width={16}
+                  height={16}
+                />
+              </div>
+            </ActionButton>
           </div>
         </div>
 

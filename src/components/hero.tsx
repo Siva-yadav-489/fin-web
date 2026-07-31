@@ -62,8 +62,12 @@ export default function Hero() {
           middlemen.
         </p>
         <div className="flex gap-2 flex-wrap justify-center font-cirka">
-          <ActionButton buttonText="Book a demo" href="#" type="solid" />
-          <ActionButton buttonText="Explore the docs" href="#" />
+          <ActionButton href="#" type="solid" className="pt-2 pb-1.25 px-10">
+            <span>Book a demo</span>
+          </ActionButton>
+          <ActionButton href="#" className="pt-2 pb-1.25 px-10">
+            <span>Explore the docs</span>
+          </ActionButton>
         </div>
       </div>
 
