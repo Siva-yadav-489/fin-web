@@ -5,7 +5,7 @@ export default function Industries() {
   const cards = [
     {
       label: "Governed Data",
-      image: "/foundations/digital-twins.webp",
+      image: "/foundations/governed-data.webp",
       positionClass: "xl:absolute xl:left-0 xl:top-0 xl:w-[349px]",
     },
     {
