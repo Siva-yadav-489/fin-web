@@ -15,8 +15,8 @@ export default function Currencies() {
     { code: "KHR", name: "Distributional Fidelity", flag: "/trust-signals/distributional-fidelity.webp" },
     { code: "VND", name: "Scenario Reporting", flag: "/trust-signals/scenario-reporting.webp" },
     { code: "INR", name: "Workspace Isolation", flag: "/trust-signals/workspace-isolation.webp" },
-    { code: "BDT", name: "RBAC", flag: "/trust-signals/rbac.webp" },
-    { code: "BRL", name: "Governed Data", flag: "/trust-signals/governed-data.webp" },
+    { code: "BDT", name: "RBAC", flag: "/trust-signals/rbac-trust.webp" },
+    { code: "BRL", name: "Governed Data", flag: "/trust-signals/governed.webp" },
   ];
 
   return (
