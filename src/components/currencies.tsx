@@ -24,11 +24,9 @@ export default function Currencies() {
       {/* Coverage Title */}
       <div className="pr-0 xl:pr-24 self-start">
         <h2 className="font-cirka-medium text-[30px] leading-8 text-dark-primary mb-3.75">
-          30+ countries.
+          Trust
           <br />
-          40+ currencies.
-          <br />
-          New corridors in days.
+          Signals
         </h2>
         <a
           href="#"

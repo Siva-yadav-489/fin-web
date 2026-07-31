@@ -40,9 +40,9 @@ export default function Industries() {
       {/* Left side: Sticky Heading */}
       <div className="sticky top-0 h-screen w-full flex items-center justify-center">
         <h2 className="font-cirka-medium text-[36px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-primary">
-          Built for platforms
+        The Foundation of Enterprise
           <br />
-          moving billions
+          Decision Simulation
         </h2>
       </div>
 

@@ -4,17 +4,17 @@ import DottedBorder from "./dottedBorder";
 export default function BuildingBlocks() {
   const largeCards = [
     {
-      title: "Pay in",
+      title: "Governed Enterprise Data",
       description:
-        "Collect funds globally via bank transfers, wires, and stablecoins. Pay-ins settle directly into virtual accounts or wallets with real-time visibility.",
+        "Bring together CRM, transaction, behavioral, operational, and customer-context data into a governed foundation for enterprise simulations.",
       image: "/images/pay-in-6df544.png",
       imgAlign: "self-end",
       textAlign: "self-start",
     },
     {
-      title: "Pay out",
+      title: "Memory-Grounded Digital Twins",
       description:
-        "Send payouts to bank accounts and rails across 40+ countries. Support bulk payouts, automated workflows, and stablecoin to fiat ramps.",
+        "Build digital twins that preserve behavioral memory, enabling repeatable simulations across customers, markets, and operations.",
       image: "/images/pay-out-6df544.png",
       imgAlign: "self-start",
       textAlign: "self-end",
@@ -23,27 +23,27 @@ export default function BuildingBlocks() {
 
   const smallCards = [
     {
-      title: "Pay In & Out With Crypto",
+      title: "Decision Simulations",
       description:
-        "Accept crypto payments directly from leading exchanges. No wallets or manual transfers required for seamless crypto transactions.",
+        "Run product launches, pricing strategies, campaigns, risk scenarios, and operational decisions before committing in the real world.",
       icon: "/images/crypto-56586a.png",
     },
     {
-      title: "International Virtual Accounts",
+      title: "Enterprise Integrations",
       description:
-        "Issue multi-currency virtual accounts for collections and treasury. Available in USD, AED, EUR, and INR with flexible structures.",
+        "Connect CDPs, CRMs, commerce platforms, warehouses, and data lakes with guided integration workflows.",
       icon: "/images/virtual-accounts-56586a.png",
     },
     {
-      title: "Named USD SWIFT",
+      title: "Research & Measurement",
       description:
-        "Receive and send international USD wires through SWIFT accounts in your entity name, improving reconciliation and counterparty trust.",
+        "Measure simulation quality through distributional fidelity, segment movement, and scenario-level behavior backed by research.",
       icon: "/images/swift-56586a.png",
     },
     {
-      title: "Wallet as a Service",
+      title: "Enterprise Trust",
       description:
-        "Launch fiat and stablecoin wallets via API or white-labeled app with built-in compliance and transaction control.",
+        "Customer-cloud deployment, auditability, RBAC, and security designed for enterprise governance and technical diligence.",
       icon: "/images/wallet-56586a.png",
     },
   ];
@@ -51,15 +51,18 @@ export default function BuildingBlocks() {
   return (
     <section className="relative z-10 px-8 pt-40 md:-mt-85">
       {/* Header */}
-      <div className="max-w-176 mb-32 mx-auto text-center">
-        <p className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-secondary">
-          The building blocks
+      <div className="max-w-200 mb-32 mx-auto text-center">
+        <p className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-5xl leading-[0.93] tracking-tight text-light-secondary">
+        Built on governed data • Memory-grounded twins • Measured simulations
         </p>
-        <h2 className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-primary">
+        {/* <h2 className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-primary">
           Modular APIs designed to
           <br />
           compose.
-        </h2>
+        </h2> */}
+        <p className="text-[15px] text-gold font-haas-medium tracking-wide">
+        This comes directly from the recommended homepage proof line.
+          </p>
       </div>
 
       {/* Large Cards Grid */}

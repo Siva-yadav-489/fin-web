@@ -22,7 +22,7 @@ export default function Footer() {
         {/* Content */}
         <div className="relative z-10 text-center flex flex-col items-center gap-8 py-64 px-12">
           <h2 className="font-cirka-medium text-[48px] md:text-[5.5vw] lg:text-[70px] leading-[0.9] tracking-[-0.02em] text-light-primary">
-            Let the money flow.
+          Rehearse reality before you commit.
           </h2>
           <div className="flex gap-4 flex-wrap justify-center font-cirka-medium">
             <ActionButton href="#" type="solid" className="pt-2 pb-1.25 px-10">
@@ -34,7 +34,7 @@ export default function Footer() {
                   height={16}
                   className="size-4 mb-1"
                 />
-                <span>Get in touch</span>
+                <span>Book a demo</span>
               </div>
             </ActionButton>
             <DottedBorder className="text-light-primary!">
@@ -42,7 +42,7 @@ export default function Footer() {
                 href="#"
                 className="text-gold-light pt-2 pb-1.25 px-10"
               >
-                <span>Explore the docs</span>
+                <span>Read the Research</span>
               </ActionButton>
             </DottedBorder>
           </div>
@@ -53,13 +53,12 @@ export default function Footer() {
       <div className="grid grid-cols-1 xl:grid-cols-4 gap-16">
         {/* Logo Column */}
         <div className="footer-logo ">
-          <a href="#" className="relative block w-30 h-20">
+          <a href="#" className="relative block w-50 h-40">
             <Image
-              src="/images/logo-footer.svg"
+              src="/twinning-labs-footer.png"
               alt="Fin"
               fill
-              sizes="120px"
-              className="object-contain w-full h-full"
+              className="w-full h-full object-contain"
             />
           </a>
         </div>
@@ -77,7 +76,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Pay In
+                  Platform
                 </a>
               </li>
               <li>
@@ -85,7 +84,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Pay Out
+                  Use Cases
                 </a>
               </li>
               <li>
@@ -93,7 +92,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Virtual Accounts
+                  Research
                 </a>
               </li>
               <li>
@@ -101,7 +100,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Named USD Swift
+                  Docs
                 </a>
               </li>
               <li>
@@ -109,15 +108,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Wallets
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
-                >
-                  Crypto Payments
+                  Security & Trust
                 </a>
               </li>
             </ul>
@@ -126,7 +117,7 @@ export default function Footer() {
           {/* Industries Column */}
           <div className="footer-col">
             <h4 className="font-haas text-sm font-bold text-light-primary mb-4">
-              Industries
+            Solutions
             </h4>
             <ul className="flex flex-col gap-2 font-haas text-sm">
               <li>
@@ -134,7 +125,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Fintech
+                  Product Launch
                 </a>
               </li>
               <li>
@@ -142,7 +133,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Payments & PSP
+                  Campaign Testing
                 </a>
               </li>
               <li>
@@ -150,7 +141,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Luxury
+                  Pricing Strategy
                 </a>
               </li>
               <li>
@@ -158,7 +149,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Gaming
+                  Customer Intelligence
                 </a>
               </li>
               <li>
@@ -166,15 +157,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Payroll
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
-                >
-                  Import/Export
+                  Risk & Operations
                 </a>
               </li>
             </ul>
@@ -183,7 +166,7 @@ export default function Footer() {
           {/* About & Contact Column */}
           <div className="footer-col">
             <h4 className="font-haas text-sm font-bold text-light-primary mb-4">
-              About
+            Resources
             </h4>
             <ul className="flex flex-col gap-2 font-haas text-sm mb-8">
               <li>
@@ -191,7 +174,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Stories
+                 Journal
                 </a>
               </li>
               <li>
@@ -199,7 +182,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Merch
+                  Research
                 </a>
               </li>
               <li>
@@ -207,7 +190,7 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Company
+                  Integration Guides
                 </a>
               </li>
               <li>
@@ -215,30 +198,25 @@ export default function Footer() {
                   href="#"
                   className="text-light-primary opacity-50 hover:opacity-100 transition-opacity"
                 >
-                  Careers
+                  Trust Center
                 </a>
               </li>
             </ul>
 
             <h4 className="font-haas text-sm text-light-primary mb-4 mt-8">
-              Get in touch
+            Company
             </h4>
             <ul className="flex flex-col gap-2 font-haas text-sm mb-8">
-              <li className="text-light-primary opacity-50">sales@fin.com</li>
-              <li className="text-light-primary opacity-50">support@fin.com</li>
+              <li className="text-light-primary opacity-50">About</li>
+              <li className="text-light-primary opacity-50">Contact</li>
               <li>
                 <a href="#" className="text-light-primary opacity-50 text-sm">
-                  Book a demo
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-light-primary opacity-50 text-sm">
-                  Chat on WhatsApp
+                Careers
                 </a>
               </li>
             </ul>
 
-            <ul className="flex flex-col gap-2 font-haas text-sm mt-8">
+            {/* <ul className="flex flex-col gap-2 font-haas text-sm mt-8">
               <li>
                 <a
                   href="#"
@@ -255,14 +233,14 @@ export default function Footer() {
                   Facebook
                 </a>
               </li>
-            </ul>
+            </ul> */}
           </div>
         </nav>
 
         {/* Ask AI Widget */}
         <div className="xl:col-start-2 xl:col-span-3 flex flex-col w-fit pt-12">
           <h4 className="font-haas text-sm text-light-primary mb-4">
-            Ask AI about Fin.com
+          Ask AI about Twinninglabs.com
           </h4>
           <div className="flex gap-4 ">
             <DottedBorder>
@@ -331,7 +309,7 @@ export default function Footer() {
         {/* Footer Bottom Rights */}
         <div className="xl:col-span-4 border-t border-light-primary/15 pt-8 flex justify-between items-center">
           <p className="text-[13px] text-light-primary opacity-35 font-haas">
-            © 2026 Fin.com
+          © 2026 Twinning Labs Inc. All rights reserved.
           </p>
         </div>
       </div>

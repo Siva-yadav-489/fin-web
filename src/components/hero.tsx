@@ -54,13 +54,12 @@ export default function Hero() {
       {/* Hero Content */}
       <div className="relative z-10 text-center pt-29 pb-73 px-8 flex flex-col items-center justify-start">
         <h1 className="font-cirka-medium text-[48px] md:text-[5.5vw] lg:text-[73px] leading-[0.9] tracking-[-0.02em] text-light-primary max-w-225 mb-8 text-center">
-          Global Money
+        Rehearse Reality
           <br />
-          Movement
+          Before You Commit
         </h1>
-        <p className="mb-10 text-sm leading-0.5 tracking-tighter text-light-secondary font-haas text-center">
-          The OS for cross-border payments. One network. Direct connections. No
-          middlemen.
+        <p className="mb-10 text-sm tracking-tighter text-light-secondary max-w-[600px] font-haas text-center">
+        Turn enterprise data into governed behavioral simulations, so your team can test customer, market, and operational decisions before they happen in the real world.
         </p>
         <div className="flex gap-2 flex-wrap justify-center font-cirka">
           <ActionButton href="#" type="solid" className="pt-2 pb-1.25 px-10">
@@ -68,7 +67,7 @@ export default function Hero() {
           </ActionButton>
           <DottedBorder>
             <ActionButton href="#" className="pt-2 pb-1.25 px-10">
-              <span>Explore the docs</span>
+              <span>Read the Research</span>
             </ActionButton>
           </DottedBorder>
         </div>

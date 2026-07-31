@@ -40,25 +40,25 @@ export default function Steps() {
   const tabs = [
     {
       num: "1",
-      name: "API",
+      name: "Governance",
       img1: "/images/code-api-1.svg",
       img2: "/images/code-api-2.svg",
     },
     {
       num: "2",
-      name: "Quotes",
+      name: "Integrations",
       img1: "/images/code-api-1.svg",
       img2: "/images/code-api-2.svg",
     },
     {
       num: "3",
-      name: "Payouts",
+      name: "Deployment",
       img1: "/images/code-api-1.svg",
       img2: "/images/code-api-2.svg",
     },
     {
       num: "4",
-      name: "Webhooks",
+      name: "Research",
       img1: "/images/code-api-1.svg",
       img2: "/images/code-api-2.svg",
     },
@@ -69,10 +69,10 @@ export default function Steps() {
       {/* Section Header */}
       <div className="max-w-179.5 mx-auto mb-70 text-center">
         <p className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-secondary">
-          Ship payouts in a weekend
+        Enterprise simulation, from data to decisions.
         </p>
         <h2 className="font-cirka-medium text-[40px] md:text-[4.5vw] lg:text-[64px] leading-[0.93] tracking-tight text-light-primary mt-2">
-          Simple steps, powerful results
+        One platform. Governed data. Measured outcomes.
         </h2>
       </div>
 
