@@ -3,7 +3,8 @@
 import React, { useState, useEffect } from "react";
 import LogoSvg from "./logoSvg";
 import ActionButton from "./actionButton";
-
+import logo from "../../public/twinning-labs.png"
+import Image from "next/image";
 export default function Header() {
   const [isLightSection, setIsLightSection] = useState(false);
 
@@ -32,10 +33,9 @@ export default function Header() {
     { label: "Docs", url: "/" },
   ];
   const secondaryNavItems = [
-    { label: "Company", url: "/" },
-    { label: "Careers", url: "/" },
-    { label: "Merch", url: "/" },
-    { label: "Get in touch", url: "/" },
+    { label: "Security", url: "/" },
+    { label: "Journal", url: "/" },
+    { label: "Contact", url: "/" },
   ];
   return (
     <header
@@ -58,11 +58,12 @@ export default function Header() {
           </a>
         ))}
       </nav>
-      <LogoSvg
+      {/* <LogoSvg
         className={`w-11.25 transition-colors duration-300 ${
           isLightSection ? "fill-dark-primary" : "fill-gold-light"
         }`}
-      />
+      /> */}
+      <Image src={logo} alt="twinning-labs-logo" className="w-full h-10 object-contain"/>
       <nav className="flex items-center gap-4 place-content-end">
         <div className="flex items-center">
           {secondaryNavItems.map((item) => (

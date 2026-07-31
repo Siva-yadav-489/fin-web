@@ -205,11 +205,11 @@ export default function Globe() {
 
     // Sit the globe low in the frame so it reads as a planet rising from the
     // bottom of the hero, leaving the headline area above it dark.
-    const GLOBE_Y = -5;
+    const GLOBE_Y = -5.2;
 
     // Starting longitude (radians) so the globe begins facing a different
     // region rather than the same spot every load, plus a slow spin rate.
-    const START_ROTATION = 5.4;
+    const START_ROTATION = 5.8;
     const ROTATION_SPEED = 0.05;
 
     const earth = new THREE.Mesh(earthGeometry, earthMaterial);

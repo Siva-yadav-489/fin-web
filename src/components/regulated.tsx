@@ -18,19 +18,21 @@ export default function Regulated() {
   ];
 
   return (
-    <section id="regulated" className="bg-base-100 text-dark-primary grid grid-cols-1 xl:grid-cols-4 gap-8 py-30 px-8">
+    <section
+      id="regulated"
+      className="bg-base-100 text-dark-primary grid grid-cols-1 xl:grid-cols-4 gap-8 py-30 px-8"
+    >
       {/* Regulated Info */}
       <div className="xl:col-span-1 py-12 pr-0 xl:pr-24">
         <h2 className="font-cirka-medium text-[64px] leading-[0.93] tracking-tight text-dark-primary mb-3.75">
-          Banked.
+          Governed.
           <br />
-          Regulated.
+          Measurable.
           <br />
-          Ready.
+          Enterprise-ready.
         </h2>
         <p className="text-[13.6px] leading-4.75 text-dark-secondary font-haas">
-          From the US to the UAE, our licensed network facilitates compliant
-          money movement in over 30 countries.
+        From customer-cloud deployment and governed enterprise data to auditability and measurable simulations, every layer is designed for enterprise confidence.
         </p>
       </div>
 

@@ -8,60 +8,52 @@ export default function Faq() {
 
   const faqs = [
     {
-      q: "What is Fin?",
-      a: "Fin is a next-generation financial infrastructure for global money movement. It serves as an operating system connecting platforms directly to regional payment networks and digital currency rails, bypasses legacy correspondent banks, and settles transfers in minutes.",
+      q: "What is Twinning Labs?",
+      a: "Twinning Labs is the simulation layer for enterprise decisions. It turns governed enterprise data into memory-grounded digital twins so teams can rehearse customer, market, and operational decisions before committing in the real world.",
     },
     {
-      q: "How is Fin different from traditional banking or payment providers?",
-      a: "Traditional providers route money through multiple intermediary banks, adding delays, hidden fees, and reconciliation friction. Fin connects directly to local payment rails globally, offering a single API integration, flat transparent pricing, and instant settlements.",
+      q: "What kinds of decisions can I simulate?",
+      a: "You can simulate customer, market, product, pricing, and operational decisions — including product launches, pricing strategies, campaigns, and risk scenarios — before they happen in the real world.",
     },
     {
-      q: "What can I build with Fin?",
-      a: "You can build automated payout systems, cross-border treasury routers, digital wallets, global payroll platforms, multi-currency collections systems, and merchant payment gateways that support fiat-to-stablecoin and stablecoin-to-fiat ramps.",
+      q: "How are digital twins created?",
+      a: "Governed enterprise data — CRM, transaction, behavioral, operational, and customer-context — is brought into a governed foundation. From that foundation, Twinning Labs builds memory-grounded digital twins that preserve behavioral memory for repeatable simulations across customers, markets, and operations.",
     },
     {
-      q: "How fast are payouts?",
-      a: "Payouts to major corridors (USD, EUR, AED, INR, etc.) settle in under 5 minutes. Over 85% of transactions are processed in real-time, 24/7, including bank holidays and weekends.",
+      q: "What data sources can Twinning Labs connect to?",
+      a: "Twinning Labs connects to CDPs, CRMs, commerce platforms, warehouses, and data lakes through guided integration workflows, bringing CRM, transaction, behavioral, operational, and customer-context data into one governed foundation.",
     },
     {
-      q: "What countries and currencies do you support?",
-      a: "We support compliant money movement and virtual account issuance across 30+ countries and 40+ currencies, including major hubs in the US, Europe, UAE, India, and Southeast Asia.",
+      q: "Does Twinning Labs support customer-cloud (BYOC) deployment?",
+      a: "Yes. Twinning Labs supports customer-cloud deployment alongside auditability, RBAC, and security designed for enterprise governance and technical diligence.",
     },
     {
-      q: "Do I need licenses to use Fin?",
-      a: "No, you don't need independent banking licenses to integrate Fin. By connecting to our pre-regulated licensed network, you leverage our compliance infrastructure. All clients go through standard business onboarding (KYB) checks.",
+      q: "How are simulation results measured?",
+      a: "Simulation quality is measured through distributional fidelity, segment movement, and scenario-level behavior, backed by research — so outcomes are measurable, not just predictive.",
     },
     {
-      q: "How does compliance work?",
-      a: "Fin features built-in compliance guardrails including automated KYC/KYB checks, real-time transaction screening against global sanctions lists, anti-money laundering (AML) monitoring, and transaction velocity controls.",
+      q: "How is enterprise data secured?",
+      a: "Every layer is designed for enterprise confidence: customer-cloud deployment, governed enterprise data, auditability, RBAC, and security built for enterprise governance and technical diligence.",
     },
     {
-      q: "How does integration work?",
-      a: "Integration is direct and developer-friendly. We provide sandbox testing keys, OpenAPI compliant specifications, comprehensive documentation, and pre-built webhook scripts so you can go live in a weekend.",
+      q: "How long does implementation take?",
+      a: "Implementation follows a structured path — governance, integrations, deployment, and research — with guided integration workflows. Timelines depend on your data landscape and deployment model; book a demo to map the right plan for your team.",
     },
     {
-      q: "Can I create accounts or wallets for my users?",
-      a: "Yes. Our Wallet-as-a-Service (WaaS) model lets you programmatically create virtual accounts in the name of your end users. They can hold, receive, and send multiple fiat currencies and stablecoins.",
+      q: "What industries is Twinning Labs designed for?",
+      a: "Twinning Labs is built as the foundation of enterprise decision simulation across industries including fintech, payments & PSP, luxury, gaming, payroll, and import/export.",
     },
     {
-      q: "Is this only for crypto companies?",
-      a: "Not at all. While Fin utilizes stablecoins to facilitate 24/7 cross-border transfers, our clients include international payroll companies, luxury eCommerce marketplaces, digital gaming companies, and traditional import-export enterprises.",
+      q: "How does Twinning Labs differ from surveys or synthetic panels?",
+      a: "Surveys and forecasts are slow, static, and hard to validate — and real customer behavior often arrives only after launch. Twinning Labs replaces incomplete foresight with memory-grounded digital twins on governed enterprise data, so teams can run measurable behavioral simulations before they commit.",
     },
     {
-      q: "How much does it cost?",
-      a: "We charge a flat percentage fee per successful transaction based on your volume tier, with no monthly minimums or setup fees. Contact our sales team for custom volume packages starting at $10M/month.",
+      q: "Can I access the research behind the platform?",
+      a: "Yes. Measurement is backed by research, and you can read the research from the site to understand how distributional fidelity, segment movement, and scenario-level behavior are evaluated.",
     },
     {
-      q: "Is Fin safe to use?",
-      a: "Yes. Fin utilizes institutional-grade custodial infrastructure, keeps client funds fully segregated in tier-1 banks, and maintains insolvency-remote reserves with multi-sig security protocols.",
-    },
-    {
-      q: "Why use stablecoins for payments?",
-      a: "Stablecoins act as a bridge currency that settles instantly on public networks. They eliminate bank downtime, slash exchange fees, and allow companies to route liquidity anywhere in the world on a 24/7 basis.",
-    },
-    {
-      q: "What kind of support do you provide?",
-      a: "Every corporate client is assigned a dedicated technical account manager and access to a shared Slack/WhatsApp communication channel with our engineering team, active 24/7.",
+      q: "How do I get started?",
+      a: "Book a demo to see how Twinning Labs fits your decision workflows, or read the research to explore the methodology behind governed data, memory-grounded twins, and measured simulations.",
     },
   ];
 
@@ -114,8 +106,8 @@ export default function Faq() {
 
               {/* Answer Box */}
               <div
-                className={`overflow-hidden w-full ${
-                  isOpen ? "max-h-62.5 opacity-100 mt-4" : "max-h-0 opacity-0"
+                className={`overflow-hidden w-full transition-[max-height,opacity,margin] duration-300 ease-in-out ${
+                  isOpen ? "max-h-96 opacity-100 mt-4" : "max-h-0 opacity-0"
                 }`}
               >
                 <p className="text-[13px] leading-tight text-light-secondary font-haas">

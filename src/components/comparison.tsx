@@ -1,9 +1,9 @@
 export default function Comparison() {
   const metrics = [
-    { title: "Settlement time", metric: "<60 min", desc: "Real-time network" },
-    { title: "Total cost", metric: "0.01-0.3%", desc: "All-in pricing" },
-    { title: "Availability", metric: "24/7/365", desc: "Always on" },
-    { title: "Routing", metric: "Direct", desc: "No intermediaries" },
+    { title: "Decision Confidence", metric: "Limited Visibility", desc: "Planning based on historical reports and assumptions." },
+    { title: "Customer Insight", metric: "Surveys & forecasts", desc: "Slow, static, and they are difficult to validate.g" },
+    { title: "Validation Timing", metric: "After launch", desc: "Real customer behavior arrives when it's too late." },
+    { title: "Business Risk", metric: "High-impact", desc: "Every rollout carries financial and operational risk." },
   ];
   return (
     <div className="my-80">
@@ -23,29 +23,21 @@ export default function Comparison() {
           </div>
         ))}
       </div>
-      <section className="space-y-28 font-cirka-medium text-center text-[32px] md:text-[4vw] lg:text-[48px] leading-none tracking-[-0.02em] max-w-175 mx-auto text-light-primary">
+      <section className="space-y-28 font-cirka-medium text-center text-[32px] md:text-[4vw] lg:text-[48px] leading-none tracking-[-0.02em] max-w-200 mx-auto text-light-primary">
         {/* Old System Section */}
         <section>
           <p className="">
-            The old system moves your
-            <br />
-            payment between banks, each
-            <br />
-            adding fees and delay.
+          Enterprises still make high-stakes decisions with incomplete behavioral foresight.
           </p>
         </section>
 
         {/* New System Section */}
         <section className="flex flex-col items-center gap-5.75">
           <p className="">
-            Fin is the new financial infrastructure.
-            <br />
-            One network. Transparent pricing.
-            <br />
-            Settlement in minutes.
+          Twinning Labs is the simulation layer for enterprise decisions.
           </p>
           <p className="text-[15px] text-gold font-haas-medium tracking-wide">
-            0.006% of global GDP flows through Fin. So far.
+          Turn governed enterprise data into memory-grounded digital twins that let teams simulate customer, market, product, pricing, and operational decisions before committing in the real world.
           </p>
         </section>
       </section>

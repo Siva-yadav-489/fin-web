@@ -9,7 +9,7 @@ export default function Testimonial() {
   const testimonials = [
     {
       quote:
-        "Fin is the missing piece. We connect to every major exchange, but what our institutional clients actually care about is what happens on the fiat side.",
+        "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
       author: "Bam Azizi, CEO",
       logo: "/images/mesh-logo.svg",
       name: "Mesh",
@@ -18,8 +18,8 @@ export default function Testimonial() {
     },
     {
       quote:
-        "Fin allows us to process high-volume payouts instantly. Setting up virtual accounts for our cross-border users was incredibly straightforward.",
-      author: "Amer Baroudi, Co-Founder",
+      "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
+    author: "Bam Azizi, CEO",
       logo: "/images/nsave-testimonial.svg",
       name: "Nsave",
       photo: "/images/bam-azizi-56586a.png", // Reusing standard portrait
@@ -27,8 +27,8 @@ export default function Testimonial() {
     },
     {
       quote:
-        "With Fin's named USD SWIFT connections, our corporate customers receive funds in their own name. It has built immense trust and accelerated our cycles.",
-      author: "Jessica Chen, VP of Finance",
+        "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
+      author: "Bam Azizi, CEO",
       logo: "/images/infinite-logo.svg",
       name: "Infinite",
       photo: "/images/bam-azizi-56586a.png", // Reusing standard portrait
@@ -36,8 +36,8 @@ export default function Testimonial() {
     },
     {
       quote:
-        "Settling payouts in minutes rather than days has completely transformed our global payroll product. Fin's APIs are exceptionally well-engineered.",
-      author: "Albert Owusu, CTO",
+        "Enterprise decisions deserve more than predictions. They deserve measurable behavioral simulations built on governed data.",
+      author: "Bam Azizi, CEO",
       logo: "/images/cadana-testimonial.svg",
       name: "Cadana Pay",
       photo: "/images/bam-azizi-56586a.png", // Reusing standard portrait
