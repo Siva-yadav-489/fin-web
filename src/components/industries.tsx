@@ -4,33 +4,33 @@ import Image from "next/image";
 export default function Industries() {
   const cards = [
     {
-      label: "Fintech",
-      image: "/images/fintech-b9f852.png",
+      label: "Governed Data",
+      image: "/foundations/digital-twins.webp",
       positionClass: "xl:absolute xl:left-0 xl:top-0 xl:w-[349px]",
     },
     {
-      label: "Payments & PSP",
-      image: "/images/payments-b9f852.png",
+      label: "Digital Twins",
+      image: "/foundations/digital-twins.webp",
       positionClass: "xl:absolute xl:right-0 xl:top-[384px] xl:w-[349px]",
     },
     {
-      label: "Luxury",
-      image: "/images/luxury-b9f852.png",
+      label: "Simulations",
+      image: "/foundations/simulations.webp",
       positionClass: "xl:absolute xl:left-0 xl:top-[768px] xl:w-[349px]",
     },
     {
-      label: "Gaming",
-      image: "/images/gaming-b9f852.png",
+      label: "Insights",
+      image: "/foundations/insights.webp",
       positionClass: "xl:absolute xl:right-0 xl:top-[1152px] xl:w-[349px]",
     },
     {
-      label: "Payroll",
-      image: "/images/payroll-b9f852.png",
+      label: "Integrations",
+      image: "/foundations/integrations.webp",
       positionClass: "xl:absolute xl:left-0 xl:top-[1536px] xl:w-[349px]",
     },
     {
-      label: "Import/Export",
-      image: "/images/import-export-b9f852.png",
+      label: "Enterprise Trust",
+      image: "/foundations/enterprise-trust.webp",
       positionClass: "xl:absolute xl:right-0 xl:top-[1920px] xl:w-[349px]",
     },
   ];

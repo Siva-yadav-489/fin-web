@@ -6,17 +6,17 @@ export default function Currencies() {
   const currencyList = [
     {
       code: "AED",
-      name: "United Arab Emirates Dirham",
-      flag: "/images/aed-flag.svg",
+      name: "Governed Data",
+      flag: "/trust-signals/governed-data.webp",
     },
-    { code: "THB", name: "Thai Baht", flag: "/images/thb-flag.svg" },
-    { code: "IDR", name: "Indonesian Rupiah", flag: "/images/idr-flag.svg" },
-    { code: "PHP", name: "Philippine Peso", flag: "/images/php-flag.svg" },
-    { code: "KHR", name: "Cambodian Riel", flag: "/images/khr-flag.svg" },
-    { code: "VND", name: "Vietnamese Dong", flag: "/images/vnd-flag.svg" },
-    { code: "INR", name: "Indian Rupee", flag: "/images/inr-flag.svg" },
-    { code: "BDT", name: "Bangladeshi Taka", flag: "/images/bdt-flag.svg" },
-    { code: "BRL", name: "Brazilian Real", flag: "/images/brl-flag.svg" },
+    { code: "THB", name: "Memory Layert", flag: "/trust-signals/memory-layer.webp" },
+    { code: "IDR", name: "Digital Twins", flag: "/trust-signals/digital-twins.webp" },
+    { code: "PHP", name: "Simulation Engine", flag: "/trust-signals/simulation-engine.webp" },
+    { code: "KHR", name: "Distributional Fidelity", flag: "/trust-signals/distributional-fidelity.webp" },
+    { code: "VND", name: "Scenario Reporting", flag: "/trust-signals/scenario-reporting.webp" },
+    { code: "INR", name: "Workspace Isolation", flag: "/trust-signals/workspace-isolation.webp" },
+    { code: "BDT", name: "RBAC", flag: "/trust-signals/rbac.webp" },
+    { code: "BRL", name: "Governed Data", flag: "/trust-signals/governed-data.webp" },
   ];
 
   return (
@@ -44,18 +44,17 @@ export default function Currencies() {
             className="text-gold-shade! hover:text-gold-shade!"
           >
             <div className="flex flex-col items-center justify-center gap-1.5 px-8 py-8">
-              <div className="relative w-11 h-11">
+              <div className="relative w-40 h-40">
                 <Image
                   src={curr.flag}
-                  alt={`${curr.code} flag`}
+                  alt={`${curr.name} trust signal`}
                   fill
-                  sizes="44px"
                   className="object-contain"
                 />
               </div>
-              <span className="text-sm text-dark-primary font-haas-medium">
+              {/* <span className="text-sm text-dark-primary font-haas-medium">
                 {curr.code}
-              </span>
+              </span> */}
               <span className="text-[13px] text-dark-secondary font-haas text-center leading-tight">
                 {curr.name}
               </span>
