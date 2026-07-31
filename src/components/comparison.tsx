@@ -1,3 +1,5 @@
+import DottedBorder from "./dottedBorder";
+
 export default function Comparison() {
   const metrics = [
     { title: "Decision Confidence", metric: "Limited Visibility", desc: "Planning based on historical reports and assumptions." },
@@ -9,18 +11,21 @@ export default function Comparison() {
     <div className="my-80">
       <div className="grid grid-cols-4 w-full p-8 mb-20">
         {metrics.map((metric, idx) => (
-          <div
+          <DottedBorder
             key={idx}
-            className="px-4 space-y-2 border-l-2 border-dotted border-l-base-700"
+            sides={["left"]}
+            className=" hover:text-base-700!"
           >
-            <p className="text-sm text-light-primary">{metric.title}</p>
-            <p className="text-3xl text-gold font-cirka-medium">
-              {metric.metric}
-            </p>
-            <p className="text-[13px] text-light-secondary mt-2">
-              {metric.desc}
-            </p>
-          </div>
+            <div className="px-4 space-y-2">
+              <p className="text-sm text-light-primary">{metric.title}</p>
+              <p className="text-3xl text-gold font-cirka-medium">
+                {metric.metric}
+              </p>
+              <p className="text-[13px] text-light-secondary mt-2">
+                {metric.desc}
+              </p>
+            </div>
+          </DottedBorder>
         ))}
       </div>
       <section className="space-y-28 font-cirka-medium text-center text-[32px] md:text-[4vw] lg:text-[48px] leading-none tracking-[-0.02em] max-w-200 mx-auto text-light-primary">

@@ -5,6 +5,8 @@ import LogoSvg from "./logoSvg";
 import ActionButton from "./actionButton";
 import logo from "../../public/twinning-labs.png"
 import Image from "next/image";
+import DottedBorder from "./dottedBorder";
+
 export default function Header() {
   const [isLightSection, setIsLightSection] = useState(false);
 
@@ -78,14 +80,16 @@ export default function Header() {
             </a>
           ))}
         </div>
-        <ActionButton
-          href="#"
-          className={`transition-colors duration-300 pt-2 pb-1.25 px-10 ${
-            isLightSection ? "text-dark-primary" : "text-light-primary"
-          }`}
-        >
-          <span>Book a demo</span>
-        </ActionButton>
+        <DottedBorder>
+          <ActionButton
+            href="#"
+            className={`transition-colors duration-300 pt-2 pb-1.25 px-10 ${
+              isLightSection ? "text-dark-primary" : "text-light-primary"
+            }`}
+          >
+            <span>Book a demo</span>
+          </ActionButton>
+        </DottedBorder>
       </nav>
     </header>
   );

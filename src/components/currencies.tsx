@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import DottedBorder from "./dottedBorder";
 
 export default function Currencies() {
   const currencyList = [
@@ -36,28 +37,30 @@ export default function Currencies() {
       </div>
 
       {/* Grid of Currencies */}
-      <div className="xl:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-0 border-l border-t border-dashed border-base-700">
+      <div className="xl:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-0 ">
         {currencyList.map((curr, idx) => (
-          <div
+          <DottedBorder
             key={idx}
-            className="flex flex-col items-center justify-center gap-1.5 px-8 py-8 border-r border-b border-dashed border-base-700"
+            className="text-gold-shade! hover:text-gold-shade!"
           >
-            <div className="relative w-11 h-11">
-              <Image
-                src={curr.flag}
-                alt={`${curr.code} flag`}
-                fill
-                sizes="44px"
-                className="object-contain"
-              />
+            <div className="flex flex-col items-center justify-center gap-1.5 px-8 py-8">
+              <div className="relative w-11 h-11">
+                <Image
+                  src={curr.flag}
+                  alt={`${curr.code} flag`}
+                  fill
+                  sizes="44px"
+                  className="object-contain"
+                />
+              </div>
+              <span className="text-sm text-dark-primary font-haas-medium">
+                {curr.code}
+              </span>
+              <span className="text-[13px] text-dark-secondary font-haas text-center leading-tight">
+                {curr.name}
+              </span>
             </div>
-            <span className="text-sm text-dark-primary font-haas-medium">
-              {curr.code}
-            </span>
-            <span className="text-[13px] text-dark-secondary font-haas text-center leading-tight">
-              {curr.name}
-            </span>
-          </div>
+          </DottedBorder>
         ))}
       </div>
     </section>

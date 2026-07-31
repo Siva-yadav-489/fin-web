@@ -3,6 +3,7 @@
 import React, { useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "motion/react";
+import DottedBorder from "./dottedBorder";
 
 export default function Steps() {
   const [activeTab, setActiveTab] = useState(0);
@@ -149,23 +150,28 @@ export default function Steps() {
       {/* Tabs list */}
       <div className="grid grid-cols-4 gap-8 mt-35">
         {tabs.map((tab, idx) => (
-          <button
+          <DottedBorder
             key={idx}
-            type="button"
-            onClick={() => setActiveTab(idx)}
-            className={`flex items-center gap-4 py-8 bg-transparent  cursor-pointer transition-all duration-300 relative ${
-              activeTab === idx
-                ? "opacity-100 border-t border-gold-light"
-                : "opacity-75 hover:opacity-100 border-t border-dashed border-base-700"
-            }`}
+            sides={["top"]}
+            className={`${activeTab === idx ? "text-gold-light! hover:text-gold-light!" : "group"}`}
           >
-            <span className="text-[15px] text-gold-shade font-haas ">
-              {tab.num}
-            </span>
-            <span className="font-cirka-medium text-light-primary text-4xl leading-9.25 tracking-[-0.02em] ">
-              {tab.name}
-            </span>
-          </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab(idx)}
+              className={`flex items-center gap-4 py-8 bg-transparent  cursor-pointer transition-all duration-300 relative ${
+                activeTab === idx
+                  ? "opacity-100"
+                  : "opacity-75 group-hover:opacity-100 "
+              }`}
+            >
+              <span className="text-[15px] text-gold-shade font-haas ">
+                {tab.num}
+              </span>
+              <span className="font-cirka-medium text-light-primary text-4xl leading-9.25 tracking-[-0.02em] ">
+                {tab.name}
+              </span>
+            </button>
+          </DottedBorder>
         ))}
       </div>
     </section>
