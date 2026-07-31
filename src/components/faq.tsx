@@ -3,6 +3,8 @@
 import React, { useState } from "react";
 import * as motion from "motion/react-client";
 import DottedBorder from "./dottedBorder";
+import RevealText from "./revealText";
+import RevealItem from "./revealItem";
 
 export default function Faq() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -69,11 +71,7 @@ export default function Faq() {
     >
       {/* Title */}
       <h2 className="font-cirka-medium text-[48px] md:text-[60px] leading-[0.93] tracking-tight text-light-primary self-start xl:pb-8">
-        Frequently
-        <br />
-        Asked
-        <br />
-        Questions
+        <RevealText text={"Frequently\nAsked\nQuestions"} />
       </h2>
 
       {/* Accordion List */}
@@ -84,15 +82,15 @@ export default function Faq() {
         {faqs.map((faq, idx) => {
           const isOpen = openIndex === idx;
           return (
-            <DottedBorder
-              key={idx}
-              sides={["top"]}
-              className="text-base-300! hover:text-base-300!"
-            >
-              <div
-                onClick={() => handleToggle(idx)}
-                className="py-7 flex flex-col cursor-pointer group"
+            <RevealItem key={idx} index={idx}>
+              <DottedBorder
+                sides={["top"]}
+                className="text-base-300! hover:text-base-300!"
               >
+                <div
+                  onClick={() => handleToggle(idx)}
+                  className="py-7 flex flex-col cursor-pointer group"
+                >
                 {/* Question Row */}
                 <div className="flex justify-between items-center w-full select-none">
                   <span className="font-haas-medium text-lg md:text-[18px] leading-6.5 tracking-[-0.02em] text-light-primary max-w-[85%]">
@@ -126,7 +124,8 @@ export default function Faq() {
                   </p>
                 </div>
               </div>
-            </DottedBorder>
+              </DottedBorder>
+            </RevealItem>
           );
         })}
       </DottedBorder>

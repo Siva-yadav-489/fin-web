@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import RevealText from "./revealText";
 import DottedBorder from "./dottedBorder";
 
 export default function Currencies() {
@@ -24,9 +25,7 @@ export default function Currencies() {
       {/* Coverage Title */}
       <div className="pr-0 xl:pr-24 self-start">
         <h2 className="font-cirka-medium text-[30px] leading-8 text-dark-primary mb-3.75">
-          Trust
-          <br />
-          Signals
+          <RevealText text={"Trust\nSignals"} />
         </h2>
         <a
           href="#"

@@ -1,6 +1,8 @@
 import React from "react";
 import Image from "next/image";
 import ActionButton from "./actionButton";
+import RevealText from "./revealText";
+import RevealItem from "./revealItem";
 import DottedBorder from "./dottedBorder";
 
 export default function Footer() {
@@ -23,9 +25,12 @@ export default function Footer() {
         {/* Content */}
         <div className="relative z-10 text-center flex flex-col items-center gap-8 py-64 px-12">
           <h2 className="font-cirka-medium text-[48px] md:text-[5.5vw] lg:text-[70px] leading-[0.9] tracking-[-0.02em] text-light-primary">
-          Rehearse reality before you commit.
+            <RevealText text="Rehearse reality before you commit." />
           </h2>
-          <div className="flex gap-4 flex-wrap justify-center font-cirka-medium">
+          <RevealItem
+            index={2}
+            className="flex gap-4 flex-wrap justify-center font-cirka-medium"
+          >
             <ActionButton href="#" type="solid" className="pt-2 pb-1.25 px-10">
               <div className="flex items-center gap-2">
                 <Image
@@ -46,7 +51,7 @@ export default function Footer() {
                 <span>Read the Research</span>
               </ActionButton>
             </DottedBorder>
-          </div>
+          </RevealItem>
         </div>
       </div>
 

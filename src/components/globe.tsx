@@ -19,6 +19,11 @@ export default function Globe() {
     const canvas = canvasRef.current;
     if (!canvas) return;
 
+    // Start hidden and fade in once textures + relief are ready (set below in
+    // maybeReveal). Driven with inline styles so nothing else can override it.
+    canvas.style.opacity = "0";
+    canvas.style.transition = "opacity 700ms ease-out";
+
     // Flipped true once the effect tears down, so the async height-map build
     // below doesn't touch a disposed material.
     let disposed = false;
@@ -61,11 +66,28 @@ export default function Globe() {
     scene.environment = envMap;
 
     // --- Textures -----------------------------------------------------------
-    const textureLoader = new THREE.TextureLoader();
+    // Load through a manager so we know when every texture is ready and can
+    // reveal the globe only then (no bare, untextured sphere flashing in).
+    let texturesReady = false;
+    let reliefReady = false;
+    const maybeReveal = () => {
+      if (disposed || !texturesReady || !reliefReady) return;
+      renderer.render(scene, camera); // draw the final frame while still hidden
+      canvas.style.opacity = "1"; // then fade in (CSS transition on the canvas)
+    };
+
+    const manager = new THREE.LoadingManager();
+    manager.onLoad = () => {
+      texturesReady = true;
+      maybeReveal();
+    };
+    const textureLoader = new THREE.TextureLoader(manager);
 
     const goldMap = textureLoader.load("/textures/earth-daymap-2k.jpg");
     goldMap.colorSpace = THREE.SRGBColorSpace;
     goldMap.anisotropy = renderer.capabilities.getMaxAnisotropy();
+    // Repeat wrap on the longitude so the equirect seam is continuous.
+    goldMap.wrapS = THREE.RepeatWrapping;
 
     const stoneNormal = textureLoader.load("/textures/stone-normal-1k.jpg");
     const stoneRoughness = textureLoader.load(
@@ -80,7 +102,7 @@ export default function Globe() {
     }
 
     // --- Earth / gold globe -------------------------------------------------
-    const earthGeometry = new THREE.SphereGeometry(4.8, 256, 256);
+    const earthGeometry = new THREE.SphereGeometry(4.8, 160, 160);
     const earthMaterial = new THREE.MeshStandardMaterial({
       map: goldMap,
       color: new THREE.Color(0xf3dda6), // warm gold
@@ -123,11 +145,18 @@ export default function Globe() {
     // countries physically pop up out of the globe.
     const heightImg = new Image();
     heightImg.src = "/textures/earth-daymap-2k.jpg";
+    heightImg.onerror = () => {
+      // No relief is fine — don't block the reveal on it.
+      reliefReady = true;
+      maybeReveal();
+    };
     heightImg.onload = () => {
       if (disposed) return;
 
-      const W = 1024;
-      const H = 512;
+      // Half-resolution: the mask is heavily blurred anyway, so 512×256 gives
+      // the same look for a quarter of the main-thread cost.
+      const W = 512;
+      const H = 256;
       const canvas = document.createElement("canvas");
       canvas.width = W;
       canvas.height = H;
@@ -195,12 +224,18 @@ export default function Globe() {
 
       heightTex = new THREE.CanvasTexture(canvas);
       heightTex.colorSpace = THREE.NoColorSpace; // raw height data, not colour
+      // Repeat wrap on longitude so displacement is continuous across the
+      // equirect seam — otherwise the two edges split into a visible "crack".
+      heightTex.wrapS = THREE.RepeatWrapping;
 
       earthMaterial.displacementMap = heightTex;
       earthMaterial.displacementScale = 0.12; // how far land pops out
       earthMaterial.bumpMap = heightTex; // shade the raised coastlines
       earthMaterial.bumpScale = 2.5;
       earthMaterial.needsUpdate = true;
+
+      reliefReady = true;
+      maybeReveal();
     };
 
     // Sit the globe low in the frame so it reads as a planet rising from the
@@ -235,23 +270,42 @@ export default function Globe() {
     // --- Animation ----------------------------------------------------------
     const clock = new THREE.Clock();
     let frameId = 0;
-
-    const renderFrame = () => {
-      const elapsed = clock.getElapsedTime();
-      earth.rotation.y = START_ROTATION + elapsed * ROTATION_SPEED;
-      renderer.render(scene, camera);
-    };
+    let running = false;
 
     const animate = () => {
+      // Clamp delta so a pause (scrolled away / tab hidden) doesn't cause a
+      // rotation jump when we resume; drive rotation incrementally.
+      const delta = Math.min(clock.getDelta(), 0.05);
+      earth.rotation.y += delta * ROTATION_SPEED;
+      renderer.render(scene, camera);
       frameId = requestAnimationFrame(animate);
-      renderFrame();
     };
 
-    if (prefersReducedMotion) {
-      renderFrame();
-    } else {
-      animate();
-    }
+    const start = () => {
+      if (running || prefersReducedMotion) return;
+      running = true;
+      clock.getDelta(); // reset the delta so the first frame doesn't jump
+      frameId = requestAnimationFrame(animate);
+    };
+    const stop = () => {
+      running = false;
+      cancelAnimationFrame(frameId);
+    };
+
+    // Only render while the hero is on screen — no wasted GPU work once the
+    // user scrolls past it.
+    const inViewObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          if (prefersReducedMotion) renderer.render(scene, camera);
+          else start();
+        } else {
+          stop();
+        }
+      },
+      { threshold: 0 },
+    );
+    inViewObserver.observe(canvas);
 
     // --- Resize -------------------------------------------------------------
     const handleResize = () => {
@@ -267,8 +321,9 @@ export default function Globe() {
     // --- Cleanup ------------------------------------------------------------
     return () => {
       disposed = true;
-      cancelAnimationFrame(frameId);
+      stop();
       resizeObserver.disconnect();
+      inViewObserver.disconnect();
       // Don't remove the canvas — React owns that element; just drop the GL
       // context (the canvas persists across remounts, so release it fully).
       renderer.dispose();
