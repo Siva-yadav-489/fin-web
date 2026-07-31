@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import DottedBorder from "./dottedBorder";
 
 export default function Testimonial() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -78,26 +79,31 @@ export default function Testimonial() {
       {/* Selectors / Logos Grid */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-50 ">
         {testimonials.map((t, idx) => (
-          <button
+          <DottedBorder
             key={idx}
-            type="button"
-            onClick={() => setActiveIndex(idx)}
-            className={`py-7 flex items-center justify-center cursor-pointer transition-all duration-300 border-t bg-transparent ${
-              activeIndex === idx
-                ? "border-t- border-dark-primary opacity-100"
-                : "border-t border-dashed border-base-700 opacity-40 hover:opacity-70"
-            }`}
+            sides={["top"]}
+            className={`${activeIndex === idx ? "text-dark-primary! hover:text-dark-primary!" : "group hover:text-dark-primary!"}`}
           >
-            <div className="relative h-11 w-32">
-              <Image
-                src={t.logo}
-                alt={t.name}
-                fill
-                sizes="128px"
-                className="object-contain"
-              />
-            </div>
-          </button>
+            <button
+              type="button"
+              onClick={() => setActiveIndex(idx)}
+              className={`py-7 flex items-center justify-center cursor-pointer transition-all duration-300 bg-transparent ${
+                activeIndex === idx
+                  ? "opacity-100"
+                  : "opacity-40 group-hover:opacity-70"
+              }`}
+            >
+              <div className="relative h-11 w-32">
+                <Image
+                  src={t.logo}
+                  alt={t.name}
+                  fill
+                  sizes="128px"
+                  className="object-contain"
+                />
+              </div>
+            </button>
+          </DottedBorder>
         ))}
       </div>
     </section>

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import ActionButton from "./actionButton";
 import Globe from "./globe";
+import DottedBorder from "./dottedBorder";
 
 export default function Hero() {
   const partners = [
@@ -65,9 +66,11 @@ export default function Hero() {
           <ActionButton href="#" type="solid" className="pt-2 pb-1.25 px-10">
             <span>Book a demo</span>
           </ActionButton>
-          <ActionButton href="#" className="pt-2 pb-1.25 px-10">
-            <span>Explore the docs</span>
-          </ActionButton>
+          <DottedBorder>
+            <ActionButton href="#" className="pt-2 pb-1.25 px-10">
+              <span>Explore the docs</span>
+            </ActionButton>
+          </DottedBorder>
         </div>
       </div>
 

@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import ActionButton from "./actionButton";
+import DottedBorder from "./dottedBorder";
 
 export default function Footer() {
   return (
@@ -36,13 +37,14 @@ export default function Footer() {
                 <span>Get in touch</span>
               </div>
             </ActionButton>
-            <ActionButton
-              href="#"
-              className="text-gold-light pt-2 pb-1.25 px-10"
-              hoverEnabled={false}
-            >
-              <span>Explore the docs</span>
-            </ActionButton>
+            <DottedBorder className="text-light-primary!">
+              <ActionButton
+                href="#"
+                className="text-gold-light pt-2 pb-1.25 px-10"
+              >
+                <span>Explore the docs</span>
+              </ActionButton>
+            </DottedBorder>
           </div>
         </div>
       </div>
@@ -263,60 +265,66 @@ export default function Footer() {
             Ask AI about Fin.com
           </h4>
           <div className="flex gap-4 ">
-            <ActionButton href="#" className="p-3 h-full w-full">
-              <div className="flex items-center gap-2">
-                <Image
-                  src={"/images/chatgpt.svg"}
-                  alt=""
-                  width={16}
-                  height={16}
-                  className="size-4"
-                />
-                <span>ChatGPT </span>
-                <Image
-                  src={"images/top-right-arrow.svg"}
-                  alt=""
-                  width={16}
-                  height={16}
-                />
-              </div>
-            </ActionButton>
-            <ActionButton href="#" className="p-3 h-full w-full">
-              <div className="flex items-center gap-2">
-                <Image
-                  src={"/images/claude.svg"}
-                  alt=""
-                  width={16}
-                  height={16}
-                  className="size-4"
-                />
-                <span>Claude </span>
-                <Image
-                  src={"images/top-right-arrow.svg"}
-                  alt=""
-                  width={16}
-                  height={16}
-                />
-              </div>
-            </ActionButton>
-            <ActionButton href="#" className="p-3 h-full w-full">
-              <div className="flex items-center gap-2">
-                <Image
-                  src={"/images/perplexity.svg"}
-                  alt=""
-                  width={16}
-                  height={16}
-                  className="size-4"
-                />
-                <span>Perplexity </span>
-                <Image
-                  src={"images/top-right-arrow.svg"}
-                  alt=""
-                  width={16}
-                  height={16}
-                />
-              </div>
-            </ActionButton>
+            <DottedBorder>
+              <ActionButton href="#" className="px-3 py-1.5 h-full w-full">
+                <div className="flex items-center gap-2">
+                  <Image
+                    src={"/images/chatgpt.svg"}
+                    alt=""
+                    width={16}
+                    height={16}
+                    className="size-4"
+                  />
+                  <span>ChatGPT </span>
+                  <Image
+                    src={"images/top-right-arrow.svg"}
+                    alt=""
+                    width={16}
+                    height={16}
+                  />
+                </div>
+              </ActionButton>
+            </DottedBorder>
+            <DottedBorder>
+              <ActionButton href="#" className="px-3 py-1.5 h-full w-full">
+                <div className="flex items-center gap-2">
+                  <Image
+                    src={"/images/claude.svg"}
+                    alt=""
+                    width={16}
+                    height={16}
+                    className="size-4"
+                  />
+                  <span>Claude </span>
+                  <Image
+                    src={"images/top-right-arrow.svg"}
+                    alt=""
+                    width={16}
+                    height={16}
+                  />
+                </div>
+              </ActionButton>
+            </DottedBorder>
+            <DottedBorder>
+              <ActionButton href="#" className="px-3 py-1.5 h-full w-full">
+                <div className="flex items-center gap-2">
+                  <Image
+                    src={"/images/perplexity.svg"}
+                    alt=""
+                    width={16}
+                    height={16}
+                    className="size-4"
+                  />
+                  <span>Perplexity </span>
+                  <Image
+                    src={"images/top-right-arrow.svg"}
+                    alt=""
+                    width={16}
+                    height={16}
+                  />
+                </div>
+              </ActionButton>
+            </DottedBorder>
           </div>
         </div>
 

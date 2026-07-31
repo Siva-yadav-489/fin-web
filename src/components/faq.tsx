@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import * as motion from "motion/react-client";
+import DottedBorder from "./dottedBorder";
 
 export default function Faq() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -70,7 +71,10 @@ export default function Faq() {
   };
 
   return (
-    <section id="faq" className="grid grid-cols-1 xl:grid-cols-2 gap-8 px-8 pt-32 w-full  mx-auto">
+    <section
+      id="faq"
+      className="grid grid-cols-1 xl:grid-cols-2 gap-8 px-8 pt-32 w-full  mx-auto"
+    >
       {/* Title */}
       <h2 className="font-cirka-medium text-[48px] md:text-[60px] leading-[0.93] tracking-tight text-light-primary self-start xl:pb-8">
         Frequently
@@ -81,51 +85,59 @@ export default function Faq() {
       </h2>
 
       {/* Accordion List */}
-      <div className="border-t border-dashed border-base-700">
+      <DottedBorder
+        sides={["top"]}
+        className="text-base-300! hover:text-base-300!"
+      >
         {faqs.map((faq, idx) => {
           const isOpen = openIndex === idx;
           return (
-            <div
+            <DottedBorder
               key={idx}
-              onClick={() => handleToggle(idx)}
-              className="border-b border-dashed border-base-700 py-7 flex flex-col cursor-pointer group"
+              sides={["top"]}
+              className="text-base-300! hover:text-base-300!"
             >
-              {/* Question Row */}
-              <div className="flex justify-between items-center w-full select-none">
-                <span className="font-haas-medium text-lg md:text-[18px] leading-6.5 tracking-[-0.02em] text-light-primary max-w-[85%]">
-                  {faq.q}
-                </span>
-                <span className="relative w-4 h-4 flex items-center justify-center">
-                  <motion.span
-                    initial={false}
-                    animate={{
-                      scaleY: isOpen ? 0 : 1,
-                    }}
-                    transition={{
-                      duration: 0.3,
-                      ease: "easeInOut",
-                    }}
-                    className="absolute left-1/2 top-1/2 h-4 w-px -translate-x-1/2 -translate-y-1/2 bg-light-primary origin-center"
-                  />
-
-                  <span className="absolute left-1/2 top-1/2 h-px w-4 -translate-x-1/2 -translate-y-1/2 bg-light-primary" />
-                </span>
-              </div>
-
-              {/* Answer Box */}
               <div
-                className={`overflow-hidden w-full ${
-                  isOpen ? "max-h-62.5 opacity-100 mt-4" : "max-h-0 opacity-0"
-                }`}
+                onClick={() => handleToggle(idx)}
+                className="py-7 flex flex-col cursor-pointer group"
               >
-                <p className="text-[13px] leading-tight text-light-secondary font-haas">
-                  {faq.a}
-                </p>
+                {/* Question Row */}
+                <div className="flex justify-between items-center w-full select-none">
+                  <span className="font-haas-medium text-lg md:text-[18px] leading-6.5 tracking-[-0.02em] text-light-primary max-w-[85%]">
+                    {faq.q}
+                  </span>
+                  <span className="relative w-4 h-4 flex items-center justify-center">
+                    <motion.span
+                      initial={false}
+                      animate={{
+                        scaleY: isOpen ? 0 : 1,
+                      }}
+                      transition={{
+                        duration: 0.3,
+                        ease: "easeInOut",
+                      }}
+                      className="absolute left-1/2 top-1/2 h-4 w-px -translate-x-1/2 -translate-y-1/2 bg-light-primary origin-center"
+                    />
+
+                    <span className="absolute left-1/2 top-1/2 h-px w-4 -translate-x-1/2 -translate-y-1/2 bg-light-primary" />
+                  </span>
+                </div>
+
+                {/* Answer Box */}
+                <div
+                  className={`overflow-hidden w-full ${
+                    isOpen ? "max-h-62.5 opacity-100 mt-4" : "max-h-0 opacity-0"
+                  }`}
+                >
+                  <p className="text-[13px] leading-tight text-light-secondary font-haas">
+                    {faq.a}
+                  </p>
+                </div>
               </div>
-            </div>
+            </DottedBorder>
           );
         })}
-      </div>
+      </DottedBorder>
     </section>
   );
 }
